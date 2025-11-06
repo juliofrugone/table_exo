@@ -42,9 +42,7 @@ caption {
 .main-container {
   display: grid;
 }
-.main-header {
 
-}
 .nav {
   background-color: black;
   display: flex;
